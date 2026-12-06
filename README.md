@@ -27,7 +27,8 @@ Dès que tu changes de zone en jeu, l'app affiche « Capture active » et commen
 ## Utilisation
 
 - Laisse l'app ouverte pendant que tu joues : elle découpe toute seule tes sorties
-  (zone noire, donjon de groupe…) et les range dans l'**Historique**.
+  (zone noire, donjon de groupe…) et les range dans l'**Historique**, où chaque activité s'affiche comme
+  pendant la session (vue d'ensemble, combat, loot, progression).
 - **Session** : ce que tu fais en ce moment (fame/h, coffres, combat du groupe…).
 - **Coffres en groupe** (butin libre) : ta part est comptée même quand un coéquipier ouvre le coffre ;
   sa valeur est alors estimée (« estimé ») d'après les coffres du même type que tu as ouverts toi-même.
@@ -37,7 +38,9 @@ Dès que tu changes de zone en jeu, l'app affiche « Capture active » et commen
   donneront à celui qui les ramasse.
 - **Combat** : dégâts, soins et dégâts reçus de chaque membre du groupe (qui a frappé qui, avec quels sorts),
   et ce que chaque buff / debuff a rajouté (robe royale, nourriture, baisses d'armure…).
-- **Rentabilité** : ce qui rapporte le plus, par tier de zone et par niveau de donjon.
+- **Rentabilité** : ce qui rapporte le plus, par tier de zone et par niveau de donjon, avec une catégorie
+  par contenu : papillonnage solo, papillonnage en groupe (sorties PvE seulement), Routes d'Avalon,
+  donjons de groupe, donjons avaloniens, Sanctuaires des Dragons, Terres Ancestrales (létales / non létales).
 - ExitLag, VPN : ça marche aussi.
 
 ## Un problème ?
