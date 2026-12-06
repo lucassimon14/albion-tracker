@@ -5,8 +5,9 @@
 Albion Tracker suit ta fame, ton silver et ton loot pendant que tu joues : fame/heure, coffres,
 DPS meter du groupe, historique de tes sorties et rentabilité par zone.
 
-Il **lit seulement** le trafic réseau du jeu sur ton PC : il ne modifie rien, n'envoie rien, et tes
-données restent sur ton ordinateur.
+Il **lit seulement** le trafic réseau du jeu sur ton PC : il ne modifie rien et tes données restent sur
+ton ordinateur. (Il télécharge seulement les images des objets depuis le site d'Albion, et vérifie au
+démarrage s'il existe une nouvelle version.)
 
 ## Installer (5 minutes, une seule fois)
 
@@ -28,6 +29,10 @@ Dès que tu changes de zone en jeu, l'app affiche « Capture active » et commen
 - Laisse l'app ouverte pendant que tu joues : elle découpe toute seule tes sorties
   (zone noire, donjon de groupe…) et les range dans l'**Historique**.
 - **Session** : ce que tu fais en ce moment (fame/h, coffres, combat du groupe…).
+- **Coffres en groupe** (butin libre) : ta part est comptée même quand un coéquipier ouvre le coffre ;
+  sa valeur est alors estimée (« estimé ») d'après les coffres du même type que tu as ouverts toi-même.
+- **Combat** : dégâts, soins et dégâts reçus de chaque membre du groupe (qui a frappé qui, avec quels sorts),
+  et ce que chaque buff / debuff a rajouté (robe royale, nourriture, baisses d'armure…).
 - **Rentabilité** : ce qui rapporte le plus, par tier de zone et par niveau de donjon.
 - ExitLag, VPN : ça marche aussi.
 
@@ -35,11 +40,14 @@ Dès que tu changes de zone en jeu, l'app affiche « Capture active » et commen
 
 - **« Npcap n'est pas installé »** : refais l'étape 1, puis relance l'app.
 - **Rien ne bouge en jeu** : change de zone une fois (entrer / sortir d'une ville suffit).
-- **Pour signaler un bug** : dans l'app, **Réglages → Ouvrir le dossier**, et envoie le fichier
-  **albion_tracker.log** avec une phrase sur ce que tu faisais.
+- **« Capture à vérifier »** (bandeau orange) : souvent après une mise à jour d'Albion. Regarde s'il
+  existe une nouvelle version d'Albion Tracker (bouton dans le bandeau).
+- **Pour signaler un bug** : dans l'app, **Réglages → Copier le rapport**, puis colle-le dans ton
+  message avec une phrase sur ce que tu faisais. (Le rapport ne contient pas ton nom de personnage.)
 
 ## Mettre à jour / désinstaller
 
-- **Mise à jour** : ferme l'app, lance le nouvel installeur. Ton historique est gardé.
+- **Mise à jour** : quand une nouvelle version sort, l'app l'affiche (bandeau doré, pastille sur
+  Réglages). Ferme l'app, lance le nouvel installeur. Ton historique est gardé.
 - **Désinstaller** : Paramètres Windows → Applications → Albion Tracker → Désinstaller.
   Ton historique reste dans `%APPDATA%\AlbionTracker` (supprime ce dossier pour tout effacer).
