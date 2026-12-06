@@ -30,6 +30,8 @@ Dès que tu changes de zone en jeu, l'app affiche « Capture active » et commen
   (zone noire, donjon de groupe…) et les range dans l'**Historique**, où chaque activité s'affiche comme
   pendant la session (vue d'ensemble, combat, loot, progression).
 - **Session** : ce que tu fais en ce moment (fame/h, coffres, combat du groupe…).
+- **Graphique** : la fame de chaque monstre tué, au fil de l'activité (et l'étage en cours en donjon) ;
+  glisse dessus pour zoomer sur une période.
 - **Coffres en groupe** (butin libre) : ta part est comptée même quand un coéquipier ouvre le coffre ;
   sa valeur est alors estimée (« estimé ») d'après les coffres du même type que tu as ouverts toi-même.
 - **Loot des monstres** : l'onglet *Loot* montre aussi ce que chaque membre du groupe ramasse sur les monstres
