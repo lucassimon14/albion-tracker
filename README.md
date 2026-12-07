@@ -40,6 +40,8 @@ Dès que tu changes de zone en jeu, l'app affiche « Capture active » et commen
   donneront à celui qui les ramasse.
 - **Combat** : dégâts, soins et dégâts reçus de chaque membre du groupe (qui a frappé qui, avec quels sorts),
   et ce que chaque buff / debuff a rajouté (robe royale, nourriture, baisses d'armure…).
+- **Morts** : qui t'a tué et ce que tu as perdu (équipement + inventaire, valeur estimée par le jeu),
+  repérées sur le graphique, détaillées dans l'onglet *Loot* et déduites de la rentabilité.
 - **Historique** : cherche une sortie (zone, arme, joueur…), filtre par type d'activité ; chaque semaine
   est résumée (temps, fame, fame/h, silver + loot).
 - **Rentabilité** : ce qui rapporte le plus, par tier de zone et par niveau de donjon, avec une catégorie
