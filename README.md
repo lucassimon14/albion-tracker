@@ -30,8 +30,8 @@ Dès que tu changes de zone en jeu, l'app affiche « Capture active » et commen
   (zone noire, donjon de groupe…) et les range dans l'**Historique**, où chaque activité s'affiche comme
   pendant la session (vue d'ensemble, combat, loot, progression).
 - **Session** : ce que tu fais en ce moment (fame/h, coffres, combat du groupe…).
-- **Graphique** : la fame de chaque monstre tué, au fil de l'activité (et l'étage en cours en donjon) ;
-  glisse dessus pour zoomer sur une période.
+- **Graphique** : la fame de chaque monstre tué, au fil de l'activité, par type de monstre (et l'étage en
+  cours en donjon) ; glisse dessus pour zoomer sur une période.
 - **Coffres en groupe** (butin libre) : ta part est comptée même quand un coéquipier ouvre le coffre ;
   sa valeur est alors estimée (« estimé ») d'après les coffres du même type que tu as ouverts toi-même.
 - **Loot des monstres** : l'onglet *Loot* montre aussi ce que chaque membre du groupe ramasse sur les monstres
@@ -40,9 +40,13 @@ Dès que tu changes de zone en jeu, l'app affiche « Capture active » et commen
   donneront à celui qui les ramasse.
 - **Combat** : dégâts, soins et dégâts reçus de chaque membre du groupe (qui a frappé qui, avec quels sorts),
   et ce que chaque buff / debuff a rajouté (robe royale, nourriture, baisses d'armure…).
+- **Historique** : cherche une sortie (zone, arme, joueur…), filtre par type d'activité ; chaque semaine
+  est résumée (temps, fame, fame/h, silver + loot).
 - **Rentabilité** : ce qui rapporte le plus, par tier de zone et par niveau de donjon, avec une catégorie
   par contenu : papillonnage solo, papillonnage en groupe (sorties PvE seulement), Routes d'Avalon,
   donjons de groupe, donjons avaloniens, Sanctuaires des Dragons, Terres Ancestrales (létales / non létales).
+  Sur 7 jours, 30 jours ou tout ; une zone n'est classée qu'à partir de 15 min de données.
+- Un petit **« ? »** à côté d'un titre : survole-le pour l'explication.
 - ExitLag, VPN : ça marche aussi.
 
 ## Un problème ?
@@ -57,6 +61,7 @@ Dès que tu changes de zone en jeu, l'app affiche « Capture active » et commen
 ## Mettre à jour / désinstaller
 
 - **Mise à jour** : quand une nouvelle version sort, l'app l'affiche (bandeau doré, pastille sur
-  Réglages). Ferme l'app, lance le nouvel installeur. Ton historique est gardé.
+  Réglages). Clique sur **Mettre à jour** : l'app télécharge la nouvelle version, l'installe et se rouvre
+  toute seule. Ton historique est gardé. (Avant la 0.8.0 : ferme l'app et lance le nouvel installeur.)
 - **Désinstaller** : Paramètres Windows → Applications → Albion Tracker → Désinstaller.
   Ton historique reste dans `%APPDATA%\AlbionTracker` (supprime ce dossier pour tout effacer).
