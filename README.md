@@ -6,6 +6,8 @@ Albion Tracker suit ta fame, ton silver et ton loot pendant que tu joues : fame/
 DPS meter du groupe, combats PvP et arène, morts, historique de tes sorties, rentabilité par zone, et
 vérification du coffre de guilde après une sortie.
 
+![Une session en donjon de groupe : fame, silver, loot et fame par minute](images/session.png)
+
 Il **lit seulement** le trafic réseau du jeu sur ton PC : il ne modifie rien et tes données restent sur
 ton ordinateur. (Il télécharge seulement les images des objets depuis le site d'Albion, et vérifie au
 démarrage s'il existe une nouvelle version.)
@@ -44,11 +46,15 @@ Dès que tu changes de zone en jeu, l'app affiche « Capture active » et commen
 - **Combat** (PvE) : dégâts, soins et dégâts reçus de chaque membre du groupe (qui a frappé qui, avec quels
   sorts), et ce que chaque buff / debuff a rajouté (robe royale, nourriture, baisses d'armure, baisses de
   PV max comme la Malédiction réductrice…).
+
+  ![DPS meter du groupe, avec le détail des sorts](images/combat.png)
 - **Combat** (PvP) : bascule *PvP* dès qu'il y a eu des coups entre joueurs.
   - *Arène* : le score, le face-à-face des deux équipes et ton rôle (dégâts, soins, qui tu as tenu en vie).
   - *Zone noire, rouge…* : ce qui s'est passé (combat contesté pendant un boss, en surnombre, en
     sous-nombre…), les morts et kills de chaque camp, le groupe par rôle, les joueurs d'en face, ton rôle
     et ce qui t'a tué. Le détail d'un joueur, la chronologie et le journal des coups sont repliés en bas.
+
+  ![Arène 1 contre 1 : les manches, vos deux vies et les sorts de chacun](images/arene.png)
 - **Morts** : qui t'a tué et ce que tu as perdu (équipement + inventaire, valeur estimée par le jeu),
   repérées sur le graphique, détaillées dans l'onglet *Loot* et déduites de la rentabilité. Une perte n'est
   comptée que là où l'on perd son équipement (zones noires et rouges, routes d'Avalon, et ce qu'on y ouvre).
@@ -60,12 +66,18 @@ Dès que tu changes de zone en jeu, l'app affiche « Capture active » et commen
   Comparé : ce que le groupe a ramassé sur les monstres et les joueurs, et ce que tu as pris dans les
   coffres (le jeu n'envoie pas ce que les autres y prennent). Les objets non échangeables (sacs d'argent et
   tomes ramassés, jetons) sont ignorés, et la qualité n'est pas comparée.
+
+  ![Coffre de guilde : ce qui manque dans l'onglet choisi](images/coffre.png)
 - **Historique** : cherche une sortie (zone, arme, joueur…), filtre par type d'activité ; chaque semaine
   est résumée (temps, fame, fame/h, silver + loot).
+
+  ![Historique des sorties, groupé par jour](images/historique.png)
 - **Rentabilité** : ce qui rapporte le plus, par tier de zone et par niveau de donjon, avec une catégorie
   par contenu : papillonnage solo, papillonnage en groupe (sorties PvE seulement), Routes d'Avalon,
   donjons de groupe, donjons avaloniens, Sanctuaires des Dragons, Terres Ancestrales (létales / non létales).
   Sur 7 jours, 30 jours ou tout ; une zone n'est classée qu'à partir de 15 min de données.
+
+  ![Rentabilité par tier et par zone](images/rentabilite.png)
 - Un petit **« ? »** à côté d'un titre : survole-le pour l'explication.
 - ExitLag, VPN : ça marche aussi.
 
