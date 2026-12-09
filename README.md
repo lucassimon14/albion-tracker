@@ -29,6 +29,10 @@ Dès que tu changes de zone en jeu, l'app affiche « Capture active » et commen
 
 ## Utilisation
 
+- **Démarrer avec Windows** (proposé coché à l'installation, modifiable dans *Réglages*) : l'app se lance
+  avec ta session, sans fenêtre (icône près de l'horloge), et s'ouvre toute seule quand tu lances Albion :
+  plus besoin d'y penser. La croix cache la fenêtre sans arrêter le comptage ; pour l'arrêter vraiment :
+  clic droit sur l'icône près de l'horloge › **Quitter**.
 - Laisse l'app ouverte pendant que tu joues : elle découpe toute seule tes sorties
   (zone noire, donjon de groupe…) et les range dans l'**Historique**, où chaque activité s'affiche comme
   pendant la session (vue d'ensemble, combat, loot, progression).
@@ -95,5 +99,6 @@ Dès que tu changes de zone en jeu, l'app affiche « Capture active » et commen
 - **Mise à jour** : quand une nouvelle version sort, l'app l'affiche (bandeau doré, pastille sur
   Réglages). Clique sur **Mettre à jour** : l'app télécharge la nouvelle version, l'installe et se rouvre
   toute seule. Ton historique est gardé. (Avant la 0.8.0 : ferme l'app et lance le nouvel installeur.)
-- **Désinstaller** : Paramètres Windows → Applications → Albion Tracker → Désinstaller.
+- **Désinstaller** : Paramètres Windows → Applications → Albion Tracker → Désinstaller (le démarrage avec
+  Windows est retiré aussi).
   Ton historique reste dans `%APPDATA%\AlbionTracker` (supprime ce dossier pour tout effacer).
