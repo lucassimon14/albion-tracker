@@ -35,7 +35,10 @@ Dès que tu changes de zone en jeu, l'app affiche « Capture active » et commen
   clic droit sur l'icône près de l'horloge › **Quitter**.
 - Laisse l'app ouverte pendant que tu joues : elle découpe toute seule tes sorties
   (zone noire, donjon de groupe…) et les range dans l'**Historique**, où chaque activité s'affiche comme
-  pendant la session (vue d'ensemble, combat, loot, progression).
+  pendant la session (vue d'ensemble, combat, loot, progression). En groupe, une sortie reste une seule
+  activité où qu'elle mène (zone noire, donjon, raid…) tant que tu restes dans le groupe, même avec une
+  longue attente avant un boss.
+- **En bas du menu** : ton personnage, ton serveur et la zone où tu es.
 - **Session** : ce que tu fais en ce moment (fame/h, coffres, combat du groupe…).
 - **Graphique** : la fame de chaque monstre tué, au fil de l'activité, par type de monstre (et l'étage en
   cours en donjon) ; glisse dessus pour zoomer sur une période.
