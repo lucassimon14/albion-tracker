@@ -28,7 +28,10 @@ body:
     id: rapport
     attributes:
       label: Rapport de l'app
-      description: Dans l'app, Réglages → « Signaler sur GitHub » ou « Copier le rapport », puis colle-le ici (Ctrl+V).
+      description: >-
+        Dans l'app, Réglages → « Signaler sur GitHub » ou « Copier le rapport », puis colle-le ici (Ctrl+V).
+        Si l'app ne s'ouvre pas du tout, laisse vide et recopie plutôt le message d'erreur affiché dans
+        « Qu'est-ce qui ne va pas ? ».
       render: text
     validations:
-      required: true
+      required: false
