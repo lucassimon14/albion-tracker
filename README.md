@@ -3,7 +3,8 @@
 > **[⬇ Télécharger la dernière version](https://github.com/lucassimon14/albion-tracker/releases/latest)** — Windows 10 / 11, gratuit.
 
 Albion Tracker suit ta fame, ton silver et ton loot pendant que tu joues : fame/heure, coffres,
-DPS meter du groupe, historique de tes sorties et rentabilité par zone.
+DPS meter du groupe, combats PvP et arène, morts, historique de tes sorties, rentabilité par zone, et
+vérification du coffre de guilde après une sortie.
 
 Il **lit seulement** le trafic réseau du jeu sur ton PC : il ne modifie rien et tes données restent sur
 ton ordinateur. (Il télécharge seulement les images des objets depuis le site d'Albion, et vérifie au
@@ -34,14 +35,31 @@ Dès que tu changes de zone en jeu, l'app affiche « Capture active » et commen
   cours en donjon) ; glisse dessus pour zoomer sur une période.
 - **Coffres en groupe** (butin libre) : ta part est comptée même quand un coéquipier ouvre le coffre ;
   sa valeur est alors estimée (« estimé ») d'après les coffres du même type que tu as ouverts toi-même.
+- **Butin personnel** (« chacun sa part ») : reconnu tout seul au premier coffre à ton nom. Rien n'est
+  divisé : ce que tu ouvres et ramasses est à toi, ce que ramassent les autres est à eux.
 - **Loot des monstres** : l'onglet *Loot* montre aussi ce que chaque membre du groupe ramasse sur les monstres
   (objets, valeur), compté dans le loot du groupe et dans ta part.
 - **Tomes invendables** (non échangeables) : pas comptés en silver ; l'onglet *Loot* note la fame qu'ils
   donneront à celui qui les ramasse.
-- **Combat** : dégâts, soins et dégâts reçus de chaque membre du groupe (qui a frappé qui, avec quels sorts),
-  et ce que chaque buff / debuff a rajouté (robe royale, nourriture, baisses d'armure…).
+- **Combat** (PvE) : dégâts, soins et dégâts reçus de chaque membre du groupe (qui a frappé qui, avec quels
+  sorts), et ce que chaque buff / debuff a rajouté (robe royale, nourriture, baisses d'armure, baisses de
+  PV max comme la Malédiction réductrice…).
+- **Combat** (PvP) : bascule *PvP* dès qu'il y a eu des coups entre joueurs.
+  - *Arène* : le score, le face-à-face des deux équipes et ton rôle (dégâts, soins, qui tu as tenu en vie).
+  - *Zone noire, rouge…* : ce qui s'est passé (combat contesté pendant un boss, en surnombre, en
+    sous-nombre…), les morts et kills de chaque camp, le groupe par rôle, les joueurs d'en face, ton rôle
+    et ce qui t'a tué. Le détail d'un joueur, la chronologie et le journal des coups sont repliés en bas.
 - **Morts** : qui t'a tué et ce que tu as perdu (équipement + inventaire, valeur estimée par le jeu),
-  repérées sur le graphique, détaillées dans l'onglet *Loot* et déduites de la rentabilité.
+  repérées sur le graphique, détaillées dans l'onglet *Loot* et déduites de la rentabilité. Une perte n'est
+  comptée que là où l'on perd son équipement (zones noires et rouges, routes d'Avalon, et ce qu'on y ouvre).
+  Mis à terre puis relevé par un allié : c'est un **KO**, noté à part, pas une mort.
+- **Coffre de guilde** (menu de gauche) : après une sortie, vérifie que tout le butin a bien été déposé.
+  Choisis les activités, puis ouvre dans le jeu le coffre et l'onglet où le butin a été déposé : il
+  apparaît avec son nom, coche-le. L'app liste ce qu'elle a vu ramasser et qui **n'est pas** dans
+  l'onglet, du plus cher au moins cher ; *Retrouvés dans le coffre* montre chaque correspondance.
+  Comparé : ce que le groupe a ramassé sur les monstres et les joueurs, et ce que tu as pris dans les
+  coffres (le jeu n'envoie pas ce que les autres y prennent). Les objets non échangeables (sacs d'argent et
+  tomes ramassés, jetons) sont ignorés, et la qualité n'est pas comparée.
 - **Historique** : cherche une sortie (zone, arme, joueur…), filtre par type d'activité ; chaque semaine
   est résumée (temps, fame, fame/h, silver + loot).
 - **Rentabilité** : ce qui rapporte le plus, par tier de zone et par niveau de donjon, avec une catégorie
