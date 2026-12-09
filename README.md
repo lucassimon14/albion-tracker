@@ -91,8 +91,11 @@ Dès que tu changes de zone en jeu, l'app affiche « Capture active » et commen
 - **Rien ne bouge en jeu** : change de zone une fois (entrer / sortir d'une ville suffit).
 - **« Capture à vérifier »** (bandeau orange) : souvent après une mise à jour d'Albion. Regarde s'il
   existe une nouvelle version d'Albion Tracker (bouton dans le bandeau).
-- **Pour signaler un bug** : dans l'app, **Réglages → Copier le rapport**, puis colle-le dans ton
-  message avec une phrase sur ce que tu faisais. (Le rapport ne contient pas ton nom de personnage.)
+- **Pour signaler un bug** : remplis le formulaire **[Signaler un problème](https://github.com/lucassimon14/albion-tracker/issues/new?template=probleme.yml)**
+  (compte GitHub gratuit). Dans l'app, **Réglages → Signaler sur GitHub** copie le rapport et ouvre ce
+  formulaire (avant la 0.9.6 : **Copier le rapport**, puis ouvre le lien) ; colle-le avec une phrase sur ce
+  que tu faisais. Le rapport ne contient ni ton nom de personnage ni ton nom Windows ; le signalement est
+  public. Pas de compte GitHub : envoie le rapport directement.
 
 ## Mettre à jour / désinstaller
 

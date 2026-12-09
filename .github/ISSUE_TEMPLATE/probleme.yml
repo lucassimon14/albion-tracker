@@ -1,0 +1,34 @@
+name: Signaler un problème
+description: Quelque chose ne marche pas ou affiche un chiffre faux dans Albion Tracker.
+title: "[Problème] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Merci de prendre le temps de signaler un problème !
+        ⚠️ **Ce signalement est public.** N'écris ni ton nom de personnage ni rien de personnel.
+        (Le rapport de l'app ne contient ni ton nom de personnage ni ton nom Windows.)
+  - type: textarea
+    id: quoi
+    attributes:
+      label: Que faisais-tu ?
+      description: Le contenu (zone noire, donjon de groupe, arène…), seul ou en groupe, et à peu près quand.
+      placeholder: "Ex. : donjon de groupe 8.2 à 5, vers 21 h"
+    validations:
+      required: true
+  - type: textarea
+    id: probleme
+    attributes:
+      label: Qu'est-ce qui ne va pas ?
+      description: Ce que l'app affiche, et ce que tu attendais à la place. Une capture d'écran aide beaucoup (glisse-la ici).
+    validations:
+      required: true
+  - type: textarea
+    id: rapport
+    attributes:
+      label: Rapport de l'app
+      description: Dans l'app, Réglages → « Signaler sur GitHub » ou « Copier le rapport », puis colle-le ici (Ctrl+V).
+      render: text
+    validations:
+      required: true
