@@ -50,7 +50,8 @@ Dès que tu changes de zone en jeu, l'app affiche « Capture active » et commen
   (objets, valeur), compté dans le loot du groupe et dans ta part.
 - **Récolte et pêche** : chaque ressource récoltée et chaque poisson pêché, avec sa quantité et sa valeur
   estimée par le jeu (comptée dans le silver + loot), et les niveaux de récolte et de pêche que tu prends.
-  Leur fame est montrée à part : elle n'a pas la même échelle que celle des monstres. Une sortie de récolte
+  Leur fame est montrée à part : elle n'a pas la même échelle que celle des monstres. Si tu dépenses des points
+  d'apprentissage (apprentissage rapide), la fame en plus est comprise et indiquée, avec les points dépensés. Une sortie de récolte
   ou de pêche s'appelle « Récolte zone bleue » / « Pêche zone bleue » et a sa catégorie dans *Rentabilité*.
 - **Tomes invendables** (non échangeables) : pas comptés en silver ; l'onglet *Loot* note la fame qu'ils
   donneront à celui qui les ramasse.
