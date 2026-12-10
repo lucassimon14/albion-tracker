@@ -38,6 +38,8 @@ Dès que tu changes de zone en jeu, l'app affiche « Capture active » et commen
   pendant la session (vue d'ensemble, combat, loot, progression). En groupe, une sortie reste une seule
   activité où qu'elle mène (zone noire, donjon, raid…) tant que tu restes dans le groupe, même avec une
   longue attente avant un boss.
+- **Langue et thème** (*Réglages › Affichage*) : interface en français ou en anglais, thème sombre ou
+  clair « parchemin ».
 - **En bas du menu** : ton personnage, ton serveur et la zone où tu es.
 - **Session** : ce que tu fais en ce moment (fame/h, coffres, combat du groupe…).
 - **Graphique** : la fame de chaque monstre tué, au fil de l'activité, par type de monstre (et l'étage en
