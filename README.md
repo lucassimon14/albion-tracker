@@ -48,6 +48,10 @@ Dès que tu changes de zone en jeu, l'app affiche « Capture active » et commen
   divisé : ce que tu ouvres et ramasses est à toi, ce que ramassent les autres est à eux.
 - **Loot des monstres** : l'onglet *Loot* montre aussi ce que chaque membre du groupe ramasse sur les monstres
   (objets, valeur), compté dans le loot du groupe et dans ta part.
+- **Récolte et pêche** : chaque ressource récoltée et chaque poisson pêché, avec sa quantité et sa valeur
+  estimée par le jeu (comptée dans le silver + loot), et les niveaux de récolte et de pêche que tu prends.
+  Leur fame est montrée à part : elle n'a pas la même échelle que celle des monstres. Une sortie de récolte
+  ou de pêche s'appelle « Récolte zone bleue » / « Pêche zone bleue » et a sa catégorie dans *Rentabilité*.
 - **Tomes invendables** (non échangeables) : pas comptés en silver ; l'onglet *Loot* note la fame qu'ils
   donneront à celui qui les ramasse.
 - **Combat** (PvE) : dégâts, soins et dégâts reçus de chaque membre du groupe (qui a frappé qui, avec quels
@@ -81,7 +85,8 @@ Dès que tu changes de zone en jeu, l'app affiche « Capture active » et commen
   ![Historique des sorties, groupé par jour](images/historique.png)
 - **Rentabilité** : ce qui rapporte le plus, par tier de zone et par niveau de donjon, avec une catégorie
   par contenu : papillonnage solo, papillonnage en groupe (sorties PvE seulement), Routes d'Avalon,
-  donjons de groupe, donjons avaloniens, Sanctuaires des Dragons, Terres Ancestrales (létales / non létales).
+  récolte, pêche, donjons de groupe, donjons avaloniens, Sanctuaires des Dragons, Terres Ancestrales (létales / non
+  létales).
   Sur 7 jours, 30 jours ou tout ; une zone n'est classée qu'à partir de 15 min de données.
 
   ![Rentabilité par tier et par zone](images/rentabilite.png)
