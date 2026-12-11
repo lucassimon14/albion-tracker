@@ -25,25 +25,24 @@ démarrage s'il existe une nouvelle version.)
 - Clique sur **Installer**. Pas besoin d'être administrateur.
 
 **3. Lance Albion Tracker** depuis le Bureau ou le menu Démarrer, puis lance Albion Online.
-Dès que tu changes de zone en jeu, l'app affiche « Capture active » et commence à compter.
+L'app affiche la zone dans laquelle tu te trouve mais n'en prends connaissance que lorsque tu change de zone.
 
 ## Utilisation
 
 - **Démarrer avec Windows** (proposé coché à l'installation, modifiable dans *Réglages*) : l'app se lance
-  avec ta session, sans fenêtre (icône près de l'horloge), et s'ouvre toute seule quand tu lances Albion :
+  avec ta session, sans fenêtre (icône parmi les icones cachées de windows), et s'ouvre toute seule quand tu lances Albion :
   plus besoin d'y penser. La croix cache la fenêtre sans arrêter le comptage ; pour l'arrêter vraiment :
-  clic droit sur l'icône près de l'horloge › **Quitter**.
+  clic droit sur l'icône cachée › **Quitter**.
 - Laisse l'app ouverte pendant que tu joues : elle découpe toute seule tes sorties
   (zone noire, donjon de groupe…) et les range dans l'**Historique**, où chaque activité s'affiche comme
   pendant la session (vue d'ensemble, combat, loot, progression). En groupe, une sortie reste une seule
   activité où qu'elle mène (zone noire, donjon, raid…) tant que tu restes dans le groupe, même avec une
   longue attente avant un boss.
 - **Langue et thème** (*Réglages › Affichage*) : interface en français ou en anglais, thème sombre ou
-  clair « parchemin ».
+  clair.
 - **En bas du menu** : ton personnage, ton serveur et la zone où tu es.
 - **Session** : ce que tu fais en ce moment (fame/h, coffres, combat du groupe…).
-- **Graphique** : la fame de chaque monstre tué, au fil de l'activité, par type de monstre (et l'étage en
-  cours en donjon) ; glisse dessus pour zoomer sur une période.
+- **Graphique** : la fame de chaque monstre tué, au fil de l'activité, par type de monstre (et la zone actuelle ou l'étage en donjon) ; glisse dessus pour zoomer sur une période.
 - **Coffres en groupe** (butin libre) : ta part est comptée même quand un coéquipier ouvre le coffre ;
   sa valeur est alors estimée (« estimé ») d'après les coffres du même type que tu as ouverts toi-même.
 - **Butin personnel** (« chacun sa part ») : reconnu tout seul au premier coffre à ton nom. Rien n'est
@@ -94,7 +93,6 @@ Dès que tu changes de zone en jeu, l'app affiche « Capture active » et commen
 
   ![Rentabilité par tier et par zone](images/rentabilite.png)
 - Un petit **« ? »** à côté d'un titre : survole-le pour l'explication.
-- ExitLag, VPN : ça marche aussi.
 
 ## Un problème ?
 
@@ -105,14 +103,13 @@ Dès que tu changes de zone en jeu, l'app affiche « Capture active » et commen
 - **Pour signaler un bug** : remplis le formulaire **[Signaler un problème](https://github.com/lucassimon14/albion-tracker/issues/new?template=probleme.yml)**
   (compte GitHub gratuit). Dans l'app, **Réglages → Signaler sur GitHub** copie le rapport et ouvre ce
   formulaire (avant la 0.9.6 : **Copier le rapport**, puis ouvre le lien) ; colle-le avec une phrase sur ce
-  que tu faisais. Le rapport ne contient ni ton nom de personnage ni ton nom Windows ; le signalement est
-  public. Pas de compte GitHub : envoie le rapport directement.
+  que tu faisais.
 
 ## Mettre à jour / désinstaller
 
 - **Mise à jour** : quand une nouvelle version sort, l'app l'affiche (bandeau doré, pastille sur
   Réglages). Clique sur **Mettre à jour** : l'app télécharge la nouvelle version, l'installe et se rouvre
-  toute seule. Ton historique est gardé. (Avant la 0.8.0 : ferme l'app et lance le nouvel installeur.)
+  toute seule. Ton historique est gardé.
 - **Désinstaller** : Paramètres Windows → Applications → Albion Tracker → Désinstaller (le démarrage avec
   Windows est retiré aussi).
   Ton historique reste dans `%APPDATA%\AlbionTracker` (supprime ce dossier pour tout effacer).
