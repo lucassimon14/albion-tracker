@@ -36,8 +36,9 @@ L'app affiche la zone dans laquelle tu te trouve mais n'en prends connaissance q
 - Laisse l'app ouverte pendant que tu joues : elle découpe toute seule tes sorties
   (zone noire, donjon de groupe…) et les range dans l'**Historique**, où chaque activité s'affiche comme
   pendant la session (vue d'ensemble, combat, loot, progression). En groupe, une sortie reste une seule
-  activité où qu'elle mène (zone noire, donjon, raid…) tant que tu restes dans le groupe, même avec une
-  longue attente avant un boss.
+  activité où qu'elle mène (zone noire, donjon, raid…), même avec une longue attente avant un boss ou des
+  joueurs qui rejoignent et quittent le groupe. Une sortie est classée solo ou en groupe selon là où tu as
+  passé le plus de temps.
 - **Langue et thème** (*Réglages › Affichage*) : interface en français ou en anglais, thème sombre ou
   clair.
 - **En bas du menu** : ton personnage, ton serveur et la zone où tu es.
@@ -53,12 +54,16 @@ L'app affiche la zone dans laquelle tu te trouve mais n'en prends connaissance q
   estimée par le jeu (comptée dans le silver + loot), et les niveaux de récolte et de pêche que tu prends.
   Leur fame est montrée à part : elle n'a pas la même échelle que celle des monstres. Si tu dépenses des points
   d'apprentissage (apprentissage rapide), la fame en plus est comprise et indiquée, avec les points dépensés. Une sortie de récolte
-  ou de pêche s'appelle « Récolte zone bleue » / « Pêche zone bleue » et a sa catégorie dans *Rentabilité*.
+  ou de pêche s'appelle « Récolte zone noire », « Récolte routes d'Avalon », « Pêche zone bleue »… et a sa
+  catégorie dans *Rentabilité*.
 - **Tomes invendables** (non échangeables) : pas comptés en silver ; l'onglet *Loot* note la fame qu'ils
   donneront à celui qui les ramasse.
 - **Combat** (PvE) : dégâts, soins et dégâts reçus de chaque membre du groupe (qui a frappé qui, avec quels
   sorts), et ce que chaque buff / debuff a rajouté (robe royale, nourriture, baisses d'armure, baisses de
-  PV max comme la Malédiction réductrice…).
+  PV max comme la Malédiction réductrice…). Un joueur qui change d'arme (une pour les packs, une pour
+  les boss) est affiché avec celle qui a fait le plus de dégâts ; clique dessus pour voir chaque arme et
+  ses sorts. Les combats sont nommés d'après le boss, le mini-boss ou le monstre le plus frappé, et un
+  filtre *Boss* ne garde que les combats de boss.
 
   ![DPS meter du groupe, avec le détail des sorts](images/combat.png)
 - **Combat** (PvP) : bascule *PvP* dès qu'il y a eu des coups entre joueurs.
@@ -69,7 +74,9 @@ L'app affiche la zone dans laquelle tu te trouve mais n'en prends connaissance q
 
   ![Arène 1 contre 1 : les manches, vos deux vies et les sorts de chacun](images/arene.png)
 - **Morts** : qui t'a tué et ce que tu as perdu (équipement + inventaire, valeur estimée par le jeu),
-  repérées sur le graphique, détaillées dans l'onglet *Loot* et déduites de la rentabilité. Une perte n'est
+  repérées sur le graphique et détaillées dans l'onglet *Loot*. Le butin de la sortie que tu avais sur toi
+  est retiré de tes gains ; ton équipement perdu, lui, est montré à part (stuff par mort) sans être déduit
+  du silver/h. *Rentabilité* compte aussi les morts de chaque zone. Une perte n'est
   comptée que là où l'on perd son équipement (zones noires et rouges, routes d'Avalon, et ce qu'on y ouvre).
   Mis à terre puis relevé par un allié : c'est un **KO**, noté à part, pas une mort.
 - **Coffre de guilde** (menu de gauche) : après une sortie, vérifie que tout le butin a bien été déposé.
@@ -88,7 +95,8 @@ L'app affiche la zone dans laquelle tu te trouve mais n'en prends connaissance q
 - **Rentabilité** : ce qui rapporte le plus, par tier de zone et par niveau de donjon, avec une catégorie
   par contenu : papillonnage solo, papillonnage en groupe (sorties PvE seulement), Routes d'Avalon,
   récolte, pêche, donjons de groupe, donjons avaloniens, Sanctuaires des Dragons, Terres Ancestrales (létales / non
-  létales).
+  létales). La récolte et la pêche comparent aussi les endroits (zone noire, routes d'Avalon…), avec la
+  fame de récolte par heure comptée sans l'apprentissage rapide pour que les sorties restent comparables.
   Sur 7 jours, 30 jours ou tout ; une zone n'est classée qu'à partir de 15 min de données.
 
   ![Rentabilité par tier et par zone](images/rentabilite.png)
