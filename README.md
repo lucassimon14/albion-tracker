@@ -1,6 +1,6 @@
 # Albion Tracker — installation (version de test)
 
-> **[⬇ Télécharger la dernière version](https://github.com/lucassimon14/albion-tracker/releases/latest)** — Windows 10 / 11, gratuit.
+> **[⬇ Télécharger la dernière version](https://github.com/lucassimon14/albion-tracker/releases/latest)** — Windows 10 / 11, gratuit. · **[À venir](https://github.com/lucassimon14/albion-tracker/issues?q=is%3Aissue%20is%3Aopen%20label%3Apr%C3%A9vu%2C%22en%20cours%22)**
 
 Albion Tracker suit ta fame, ton silver et ton loot pendant que tu joues : fame/heure, coffres,
 DPS meter du groupe, combats PvP et arène, morts, historique de tes sorties, rentabilité par zone, et
@@ -112,6 +112,14 @@ L'app affiche la zone dans laquelle tu te trouve mais n'en prends connaissance q
   (compte GitHub gratuit). Dans l'app, **Réglages → Signaler sur GitHub** copie le rapport et ouvre ce
   formulaire (avant la 0.9.6 : **Copier le rapport**, puis ouvre le lien) ; colle-le avec une phrase sur ce
   que tu faisais.
+
+## À venir et idées
+
+- **Ce qui arrive** : la **[feuille de route](https://github.com/lucassimon14/albion-tracker/issues?q=is%3Aissue%20is%3Aopen%20label%3Apr%C3%A9vu%2C%22en%20cours%22)** liste ce qui est prévu ou en cours. Chaque
+  sujet y a sa page : un 👍 ou un commentaire dessus aide à choisir quoi faire en premier.
+- **Une idée ?** Propose-la avec le formulaire **[Proposer une idée](https://github.com/lucassimon14/albion-tracker/issues/new?template=idee.yml)**
+  (compte GitHub gratuit).
+- Ce qui sort dans une version est indiqué dans les notes de la page **[Versions](https://github.com/lucassimon14/albion-tracker/releases)**.
 
 ## Mettre à jour / désinstaller
 
