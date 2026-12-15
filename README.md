@@ -92,6 +92,15 @@ L'app affiche la zone dans laquelle tu te trouve mais n'en prends connaissance q
   est résumée (temps, fame, fame/h, silver + loot).
 
   ![Historique des sorties, groupé par jour](images/historique.png)
+- **Créatures de cristal** : l'araignée, le cobra et le scarabée de cristal apparaissent à des emplacements
+  fixes sur chaque carte. L'app note ceux que tu croises et les place sur une carte dessinée comme celle du
+  jeu (fond lu dans ton jeu installé, couleurs du biome) ; plus une pastille est grosse, plus l'emplacement
+  a été vu souvent. Les emplacements vus par les autres joueurs de l'app s'y ajoutent (pastilles claires),
+  dès que deux joueurs différents les ont vus.
+  **Partage** : pour ça, l'app envoie au serveur commun la carte, la créature, sa position et l'heure,
+  avec un numéro tiré au hasard à l'installation (pour compter les joueurs différents) — ni personnage, ni
+  guilde, ni compte. Activé par défaut ; **Réglages → Créatures de cristal** pour le couper (tu vois
+  toujours les emplacements des autres).
 - **Rentabilité** : ce qui rapporte le plus, par tier de zone et par niveau de donjon, avec une catégorie
   par contenu : papillonnage solo, papillonnage en groupe (sorties PvE seulement), Routes d'Avalon,
   récolte, pêche, donjons de groupe, donjons avaloniens, Sanctuaires des Dragons, Terres Ancestrales (létales / non
