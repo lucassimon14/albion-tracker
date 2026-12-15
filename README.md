@@ -96,7 +96,7 @@ L'app affiche la zone dans laquelle tu te trouve mais n'en prends connaissance q
   fixes sur chaque carte. L'app note ceux que tu croises et les place sur une carte dessinée comme celle du
   jeu (fond lu dans ton jeu installé, couleurs du biome) ; plus une pastille est grosse, plus l'emplacement
   a été vu souvent. Les emplacements vus par les autres joueurs de l'app s'y ajoutent (pastilles claires),
-  dès que deux joueurs différents les ont vus.
+  avec le nombre de joueurs qui les ont vus.
   **Partage** : pour ça, l'app envoie au serveur commun la carte, la créature, sa position et l'heure,
   avec un numéro tiré au hasard à l'installation (pour compter les joueurs différents) — ni personnage, ni
   guilde, ni compte. Activé par défaut ; **Réglages → Créatures de cristal** pour le couper (tu vois
