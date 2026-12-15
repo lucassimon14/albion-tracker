@@ -99,8 +99,9 @@ L'app affiche la zone dans laquelle tu te trouve mais n'en prends connaissance q
   avec le nombre de joueurs qui les ont vus.
   **Partage** : pour ça, l'app envoie au serveur commun la carte, la créature, sa position et l'heure,
   avec un numéro tiré au hasard à l'installation (pour compter les joueurs différents) — ni personnage, ni
-  guilde, ni compte. Activé par défaut ; **Réglages → Créatures de cristal** pour le couper (tu vois
-  toujours les emplacements des autres).
+  guilde, ni compte. Dans **Réglages → Créatures de cristal**, deux choix indépendants (oui par défaut) :
+  **Partager les miennes** (l'envoi) et **Voir celles des autres** (les emplacements des autres joueurs,
+  téléchargés sans rien envoyer).
 - **Rentabilité** : ce qui rapporte le plus, par tier de zone et par niveau de donjon, avec une catégorie
   par contenu : papillonnage solo, papillonnage en groupe (sorties PvE seulement), Routes d'Avalon,
   récolte, pêche, donjons de groupe, donjons avaloniens, Sanctuaires des Dragons, Terres Ancestrales (létales / non
