@@ -95,10 +95,12 @@ L'app affiche la zone dans laquelle tu te trouve mais n'en prends connaissance q
 - **Créatures de cristal** : l'araignée, le cobra et le scarabée de cristal apparaissent à des emplacements
   fixes sur chaque carte. L'app note ceux que tu croises et les place sur une carte dessinée comme celle du
   jeu (fond lu dans ton jeu installé, couleurs du biome) ; plus une pastille est grosse, plus l'emplacement
-  a été vu souvent. Les emplacements vus par les autres joueurs de l'app s'y ajoutent (pastilles claires),
-  avec le nombre de joueurs qui les ont vus.
-  **Partage** : pour ça, l'app envoie au serveur commun la carte, la créature, sa position et l'heure,
-  avec un numéro tiré au hasard à l'installation (pour compter les joueurs différents) — ni personnage, ni
+  a été vu souvent. Les emplacements vus par les autres joueurs de l'app s'y ajoutent, comptés comme les
+  tiens, avec le nombre de joueurs qui les ont vus. Pastille **verte** : créature vue il y a moins d'une
+  heure, sans nouvelle de sa mort (elle est peut-être encore là) ; pastille **grise barrée** : tuée il y a
+  moins d'une heure.
+  **Partage** : pour ça, l'app envoie au serveur commun la carte, la créature, sa position, l'heure où elle
+  est vue et, si tu la vois mourir, l'heure de sa mort, avec un numéro tiré au hasard à l'installation (pour compter les joueurs différents) — ni personnage, ni
   guilde, ni compte. Dans **Réglages → Créatures de cristal**, deux choix indépendants (oui par défaut) :
   **Partager les miennes** (l'envoi) et **Voir celles des autres** (les emplacements des autres joueurs,
   téléchargés sans rien envoyer).
