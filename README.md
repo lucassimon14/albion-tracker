@@ -105,8 +105,9 @@ L'app affiche la zone dans laquelle tu te trouve mais n'en prends connaissance q
   **Partager les miennes** (l'envoi) et **Voir celles des autres** (les emplacements des autres joueurs,
   téléchargés sans rien envoyer).
 - **Échanges** : chaque échange conclu avec un autre joueur (fenêtre d'échange du jeu) : avec qui, quand,
-  où, le silver et les objets reçus et donnés (avec leur qualité et leur valeur estimée), et les totaux.
-  Un échange annulé n'est pas noté. Tout reste sur ton PC.
+  où, le silver et les objets reçus et donnés (avec leur qualité et leur valeur estimée). Clique sur
+  plusieurs échanges pour voir leur total : silver, objets regroupés et bilan. Un échange annulé n'est pas
+  noté. Tout reste sur ton PC.
 - **Rentabilité** : ce qui rapporte le plus, par tier de zone et par niveau de donjon, avec une catégorie
   par contenu : papillonnage solo, papillonnage en groupe (sorties PvE seulement), Routes d'Avalon,
   récolte, pêche, donjons de groupe, donjons avaloniens, Sanctuaires des Dragons, Terres Ancestrales (létales / non
