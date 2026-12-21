@@ -1,25 +1,25 @@
 name: Proposer une idée
-description: Une amélioration ou une nouveauté que tu aimerais voir dans Albion Tracker.
+description: Une amélioration ou une nouveauté pour Albion Tracker.
 title: "[Idée] "
 labels: ["idée"]
 body:
   - type: markdown
     attributes:
       value: |
-        Merci pour ta proposition ! Avant d'écrire, jette un œil à la [feuille de route](https://github.com/lucassimon14/albion-tracker/issues?q=is%3Aissue%20label%3Apr%C3%A9vu%2C%22en%20cours%22) : elle y est peut-être déjà (un 👍 dessus suffit alors).
-        ⚠️ **Cette proposition est publique.** N'écris ni ton nom de personnage ni rien de personnel.
+        L'idée est peut-être déjà [prévue](https://github.com/lucassimon14/albion-tracker/issues?q=is%3Aissue%20label%3Apr%C3%A9vu%2C%22en%20cours%22) : dans ce cas, un 👍 dessus suffit.
+        Cette proposition est publique.
   - type: textarea
     id: idee
     attributes:
-      label: Ton idée
-      description: Ce que tu aimerais voir ou pouvoir faire dans l'app.
-      placeholder: "Ex. : voir le silver gagné par heure dans l'historique"
+      label: L'idée
+      description: Ce qui manque dans l'app.
+      placeholder: "Ex. : le silver gagné par heure dans l'historique"
     validations:
       required: true
   - type: textarea
     id: pourquoi
     attributes:
-      label: Pour quoi faire ?
-      description: Dans quel contenu ou quelle situation ça te servirait (récolte, donjon, PvP…). Une capture d'écran aide (glisse-la ici).
+      label: À quoi ça servirait
+      description: Dans quel contenu ou quelle situation (récolte, donjon, PvP…). Une capture d'écran aide.
     validations:
       required: false
