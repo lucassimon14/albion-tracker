@@ -84,7 +84,8 @@ Tout reste sur le PC. Les seules choses qui passent par internet :
 - les images des objets, prises sur le site d'Albion ;
 - la vérification des mises à jour ;
 - les créatures de cristal, si le partage est activé : seulement la carte, la position et l'heure,
-  rien sur le personnage ni la guilde. Le partage se coupe dans *Réglages*.
+  rien sur le personnage ni la guilde. Le partage se coupe sur la page *Créatures de cristal* ou
+  dans *Réglages*.
 
 ## En cas de problème
 
