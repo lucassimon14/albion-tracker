@@ -45,6 +45,9 @@ groupe ramasse sur les monstres.
 **Récolte et pêche.** Chaque ressource et chaque poisson, avec sa valeur, et la fame de récolte à
 part (elle n'a pas la même échelle que celle des monstres).
 
+**Track.** Une ligne par cible : le nombre d'indices, le temps passé, la fame et le loot du groupe. Les
+créatures de cristal tuées pendant la sortie ont aussi leur ligne.
+
 **Combat.** Le DPS meter du groupe : dégâts, soins, dégâts reçus, sort par sort, et l'apport des
 buffs et debuffs. Les combats portent le nom du boss.
 
@@ -66,7 +69,8 @@ d'ouvrir l'onglet du coffre dans le jeu, l'app liste ce qui manque.
 
 ![Historique](images/historique.png)
 
-**Rentabilité.** Ce qui rapporte le plus, par contenu et par tier de zone.
+**Rentabilité.** Ce qui rapporte le plus, par contenu et par tier de zone, et quelles
+créatures valent le plus le coup en track.
 
 ![Rentabilité](images/rentabilite.png)
 
