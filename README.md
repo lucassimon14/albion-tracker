@@ -71,7 +71,8 @@ d'ouvrir l'onglet du coffre dans le jeu, l'app liste ce qui manque.
 ![Rentabilité](images/rentabilite.png)
 
 **Créatures de cristal.** Les endroits où des araignées, cobras et scarabées de cristal ont été
-croisés, sur une carte comme celle du jeu, avec ceux vus par les autres joueurs de l'app. Vert : vue
+croisés, sur une carte comme celle du jeu, avec, si le réglage est activé, ceux vus par les autres
+joueurs de l'app. Vert : vue
 il y a moins d'une heure. Gris : tuée il y a moins d'une heure.
 
 **Échanges.** Chaque échange avec un autre joueur : avec qui, quand, et ce qui a été donné et reçu.
@@ -83,9 +84,9 @@ L'app existe en français et en anglais, avec un thème sombre ou clair (dans *R
 Tout reste sur le PC. Les seules choses qui passent par internet :
 - les images des objets, prises sur le site d'Albion ;
 - la vérification des mises à jour ;
-- les créatures de cristal, si le partage est activé : seulement la carte, la position et l'heure,
-  rien sur le personnage ni la guilde. Le partage se coupe sur la page *Créatures de cristal* ou
-  dans *Réglages*.
+- les créatures de cristal, seulement si le partage est activé (il ne l'est pas au départ) : la carte,
+  la position et l'heure, rien sur le personnage ni la guilde. Il s'active sur la page
+  *Créatures de cristal* ou dans *Réglages*.
 
 ## En cas de problème
 
