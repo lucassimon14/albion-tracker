@@ -9,7 +9,7 @@ C'est encore une version de test, il peut rester des bugs. Les signalements sont
 **[Télécharger la dernière version](https://github.com/lucassimon14/albion-tracker/releases/latest)**
 (Windows 10 et 11, gratuit)
 
-![Une session en donjon de groupe](images/session.png)
+![Une sortie en donjon de groupe](images/session.png)
 
 ## Installation
 
@@ -35,28 +35,35 @@ L'app découpe toute seule les sorties (zone noire, donjon, récolte…) et les 
 l'historique. En groupe, une sortie reste une seule sortie, même avec une longue attente avant un
 boss ou des joueurs qui vont et viennent.
 
-**Session.** L'activité en cours : fame par heure, silver, coffres, loot, et un graphique de la
-fame de chaque monstre tué, qu'on peut zoomer.
+**En cours.** L'activité du moment : fame par heure, silver, coffres, loot, et un graphique de la
+fame au fil du temps, avec les boss et les morts, qu'on peut zoomer.
 
 **Loot et coffres.** En groupe, la part d'un coffre est comptée même quand c'est un coéquipier qui
 l'ouvre. En butin personnel, chacun garde ce qu'il ramasse. L'app note aussi ce que chaque membre du
 groupe ramasse sur les monstres.
 
 **Récolte et pêche.** Chaque ressource et chaque poisson, avec sa valeur, et la fame de récolte à
-part (elle n'a pas la même échelle que celle des monstres).
+part (elle n'a pas la même échelle que celle des monstres). Les points d'apprentissage dépensés et
+restants sont affichés aussi.
 
-**Track.** Une ligne par cible : le nombre d'indices, le temps passé, la fame et le loot du groupe. Les
-créatures de cristal tuées pendant la sortie ont aussi leur ligne.
+**Track.** Une carte par cible : le nombre d'indices, le temps passé, la fame et le loot du groupe. Une
+fois la sortie terminée, les trois plus grosses prises sont sur un podium. Les créatures de cristal
+tuées pendant la sortie ont aussi leur carte.
+
+![Le podium d'une sortie track](images/track.png)
 
 **Combat.** Le DPS meter du groupe : dégâts, soins, dégâts reçus, sort par sort, et l'apport des
 buffs et debuffs. Les combats portent le nom du boss.
 
 ![DPS meter du groupe](images/combat.png)
 
-En PvP : le score et le détail en arène, et en monde ouvert un résumé du combat (qui est mort, qui
-a tué qui, le rôle de chacun).
+En PvP : le score et le détail de chaque match en arène, avec la progression des points et les
+résultats contre chaque arme, et en monde ouvert un résumé du combat (qui est mort, qui a tué qui,
+le rôle de chacun).
 
-![Arène 1 contre 1](images/arene.png)
+![Une série de matchs d'arène](images/arene_parcours.png)
+
+![Le détail d'un match en 1 contre 1](images/arene.png)
 
 **Morts.** Le tueur et ce qui a été perdu. Un KO relevé par un allié n'est pas compté comme une mort.
 
@@ -65,9 +72,16 @@ d'ouvrir l'onglet du coffre dans le jeu, l'app liste ce qui manque.
 
 ![Coffre de guilde](images/coffre.png)
 
-**Historique.** Toutes les sorties, avec une recherche (zone, arme, joueur…) et un résumé par semaine.
+**Historique.** Toutes les sorties, jour par jour, avec une recherche (activité, zone, arme…). Une sortie
+terminée peut se partager par un lien, valable 30 jours : la page montre le DPS meter et le loot du
+groupe.
 
 ![Historique](images/historique.png)
+
+**Boss et records.** Les boss et mini-boss déjà tués, ceux qui manquent encore, les meilleurs chiffres
+de l'historique et les rangs d'arène.
+
+![Boss et records](images/boss.png)
 
 **Rentabilité.** Ce qui rapporte le plus, par contenu et par tier de zone, et quelles
 créatures valent le plus le coup en track.
@@ -81,13 +95,15 @@ il y a moins d'une heure. Gris : tuée il y a moins d'une heure.
 
 **Échanges.** Chaque échange avec un autre joueur : avec qui, quand, et ce qui a été donné et reçu.
 
-L'app existe en français et en anglais, avec un thème sombre ou clair (dans *Réglages*).
+L'app existe en français et en anglais, avec trois thèmes, deux sombres et un clair (dans *Réglages*).
 
 ## Données
 
 Tout reste sur le PC. Les seules choses qui passent par internet :
 - les images des objets, prises sur le site d'Albion ;
 - la vérification des mises à jour ;
+- une activité partagée par un lien, seulement au clic sur *Partager* : le DPS meter avec les pseudos du
+  groupe et le loot total, effacés du serveur au bout de 30 jours ;
 - les créatures de cristal, seulement si le partage est activé (il ne l'est pas au départ) : la carte,
   la position et l'heure, rien sur le personnage ni la guilde. Il s'active sur la page
   *Créatures de cristal* ou dans *Réglages*.
