@@ -90,8 +90,9 @@ créatures valent le plus le coup en track.
 
 **Créatures de cristal.** Les endroits où des araignées, cobras et scarabées de cristal ont été
 croisés, sur une carte comme celle du jeu, avec, si le réglage est activé, ceux vus par les autres
-joueurs de l'app. Vert : vue
-il y a moins d'une heure. Gris : tuée il y a moins d'une heure.
+membres de la guilde. Personne d'autre n'y a accès : le serveur vérifie tout seul que le personnage est bien
+dans la guilde, il suffit de jouer quelques minutes en même temps qu'un autre membre qui a l'app. Blanc
+entouré : vue il y a moins d'une heure. Rouge barré : tuée il y a moins d'une heure.
 
 **Échanges.** Chaque échange avec un autre joueur : avec qui, quand, et ce qui a été donné et reçu.
 
@@ -104,9 +105,10 @@ Tout reste sur le PC. Les seules choses qui passent par internet :
 - la vérification des mises à jour ;
 - une activité partagée par un lien, seulement au clic sur *Partager* : le DPS meter avec les pseudos du
   groupe et le loot total, effacés du serveur au bout de 30 jours ;
-- les créatures de cristal, seulement si le partage est activé (il ne l'est pas au départ) : la carte,
-  la position et l'heure, rien sur le personnage ni la guilde. Il s'active sur la page
-  *Créatures de cristal* ou dans *Réglages*.
+- les créatures de cristal, seulement si l'un des deux réglages est activé (aucun ne l'est au départ) :
+  la carte, la position et l'heure des créatures croisées, montrées aux seuls membres de la guilde ; et, pour
+  vérifier la guilde, son identifiant et des empreintes du montant de son trésor. Jamais le nom du personnage.
+  Les réglages sont sur la page *Créatures de cristal* et dans *Réglages*.
 
 ## En cas de problème
 
